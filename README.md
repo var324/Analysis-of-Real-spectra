@@ -1,1 +1,1 @@
-# Analysis-of-Real-spectra
+# Varun Kore
